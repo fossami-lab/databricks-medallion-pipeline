@@ -1,4 +1,3 @@
-# databricks-medallion-pipeline
 # Pipeline de Dados com Arquitetura Medalhão — Databricks
 
 Pipeline de ingestão e transformação de dados desenvolvido no Databricks, 
